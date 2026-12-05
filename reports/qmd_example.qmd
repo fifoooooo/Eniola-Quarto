@@ -2,17 +2,18 @@
 title: "Historical Horse Population in Canada"
 author: "Tiffany Timbers, Jordan Bourak, Sky (Kehan) Sheng"
 editor: source
-format:                        # 4.1: table of contents
+format:
   html:
     toc: true
     toc-depth: 3
   typst:
     toc: true
     toc-depth: 3
-bibliography: references.bib   # 4.2: references
-execute:                       # 4.7: hide the code
+bibliography: references.bib
+execute:
   echo: false
   message: false
+  warning: false
 ---
 
 ```{r}
