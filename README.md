@@ -13,8 +13,7 @@ The image runs on Intel/AMD and ARM (Apple silicon) computers.
 
 ### Usage
 
-### Link to Report 
-https://github.com/fifoooooo/Eniola-Quarto/
+[View the report](https://fifoooooo.github.io/Eniola-Quarto/)
 
 #### Setup
 
